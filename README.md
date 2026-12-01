@@ -30,3 +30,15 @@ cc-auto-setup
 Setup changes only your user integrations and never runs automatically during brew install. Reopen terminals and start new VS Code conversations after setup. Signing into Claude requires your own account. Keychain prompts may need your approval; real-account switching on macOS still needs live validation. See the [CLI guide](https://github.com/cuongnguyengit/cc-auto-apt/blob/main/docs/cli.md).
 
 Binary archives are downloaded from the public distribution repository and verified with SHA-256. This tap does not require access to the private source repository.
+
+## Desktop GUI preview
+
+macOS 15+ on Apple Silicon or Intel:
+
+```sh
+brew install --cask cuongnguyengit/tap/cc-auto-desktop@preview
+```
+
+The GUI is a separate preview channel (2.0.0-preview.5). It uses the same full-install profiles; configure matching CLI companions in Settings. Claude Code CLI is installed separately. The app is ad-hoc signed, not Apple-notarized. This cask does not disable Gatekeeper or remove quarantine.
+
+[Release and checksums](https://github.com/cuongnguyengit/cc-auto-apt/releases/tag/desktop-v2.0.0-preview.5).

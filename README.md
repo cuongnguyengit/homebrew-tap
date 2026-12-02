@@ -39,6 +39,10 @@ macOS 15+ on Apple Silicon or Intel:
 brew install --cask cuongnguyengit/tap/cc-auto-desktop@preview
 ```
 
-The GUI is a separate preview channel (2.0.0-preview.5). It uses the same full-install profiles; configure matching CLI companions in Settings. Claude Code CLI is installed separately. The app is ad-hoc signed, not Apple-notarized. This cask does not disable Gatekeeper or remove quarantine.
+The GUI is a separate preview channel (2.0.0-preview.6). It uses the same full-install profiles; configure matching CLI companions in Settings. Claude Code CLI is installed separately. The app is ad-hoc signed, not Apple-notarized. This cask does not disable Gatekeeper or remove quarantine.
 
-[Release and checksums](https://github.com/cuongnguyengit/cc-auto-apt/releases/tag/desktop-v2.0.0-preview.5).
+[Release and checksums](https://github.com/cuongnguyengit/cc-auto-apt/releases/tag/desktop-v2.0.0-preview.6).
+
+## Desktop preview.6: integrated background lifecycle
+
+The tray and CLI share one background backend and the same profiles/settings. Recognized full installations refresh matching companions when the GUI starts. Fresh preferences enable sign-in startup and hidden tray mode; saved opt-outs remain respected. Closing the window keeps background work running where a tray is available. CLI start/stop is reflected in the GUI independently of quota changes. macOS adds a per-user quota-monitoring agent; per-process routing remains separate from global switching.

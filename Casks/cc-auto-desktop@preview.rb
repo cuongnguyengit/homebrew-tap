@@ -1,9 +1,9 @@
 cask "cc-auto-desktop@preview" do
   arch arm: "arm64", intel: "amd64"
 
-  version "2.0.0-preview.9"
-  sha256 arm: "25483c686d4adf86dc29ef1fe12abbdd18356c9f6797ab7934f2667340cb88b6",
-         intel: "7b74bb8dde7f1f264dcdb5487d9151750eeedd631433301bdee67055db54ebf1"
+  version "2.0.0-preview.10"
+  sha256 arm: "cdece28b7a931db93e83bdd483ea74c2b76f7c69da2c70a73c7fa73e82bdc79e",
+         intel: "11dcbebfc67a8270ed4bd06c450a620c436d0d3f0768c5d3c5123cb653e716b6"
 
   url "https://github.com/cuongnguyengit/cc-auto-apt/releases/download/desktop-v#{version}/cc-auto-desktop-#{version}-macos-#{arch}.tar.gz"
   name "CC Auto Desktop Preview"

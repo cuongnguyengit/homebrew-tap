@@ -8,6 +8,8 @@
 brew install --cask cuongnguyengit/tap/cc-auto-desktop
 ```
 
+If Homebrew asks for trust, review [the cask](Casks/cc-auto-desktop.rb) first. To trust just this cask, run `brew trust --cask cuongnguyengit/tap/cc-auto-desktop` and repeat the installation or upgrade.
+
 To upgrade an existing installation, including the previous preview cask, run
 
 ```sh

@@ -29,6 +29,10 @@ jobs:
         run: |
           set -euo pipefail
           cask=cuongnguyengit/tap/cc-auto-desktop
+          # Scope trust to this cask on the ephemeral runner for Homebrew versions that require it.
+          if brew command trust >/dev/null 2>&1; then
+            brew trust --cask "$cask"
+          fi
           brew info --cask --json=v2 "$cask" > "$RUNNER_TEMP/desktop-cask.json"
           version=$(python3 -c 'import json,sys; c=json.load(open(sys.argv[1]))["casks"][0]; assert c["token"]=="cc-auto-desktop"; print(c["version"])' "$RUNNER_TEMP/desktop-cask.json")
           mkdir -p "$RUNNER_TEMP/Apps"

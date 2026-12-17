@@ -1,10 +1,12 @@
 # CC Auto Homebrew tap
 
-## CC Auto Desktop 2.0.2
+## CC Auto Desktop 2.0.3
 
-Agent and Warm-up now discard temporary sign-in changes. After updating, quit and reopen CC Auto and check **Accounts → Sign-in health**. Sign in again for any profile already missing renewal information.
+Agent and Warm-up now recognize profiles stored only in macOS Keychain. If Warm-up cannot read Keychain, unlock it or check access permissions first.
 
-[Download and verify the desktop release](https://github.com/cuongnguyengit/cc-auto-apt/releases/tag/desktop-v2.0.2) or install it on macOS 15+ for Intel or Apple Silicon with Homebrew.
+This release retains the 2.0.2 fix that protects sign-in renewal information. After updating, quit and reopen CC Auto and check **Accounts → Sign-in health**. If renewal information is already missing, sign in again for the affected profiles.
+
+[Download and verify the desktop release](https://github.com/cuongnguyengit/cc-auto-apt/releases/tag/desktop-v2.0.3) or install it on macOS 15+ for Intel or Apple Silicon with Homebrew.
 
 ```sh
 brew install --cask cuongnguyengit/tap/cc-auto-desktop

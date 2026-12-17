@@ -1,8 +1,10 @@
 # CC Auto Homebrew tap
 
-## CC Auto Desktop 2.0.0
+## CC Auto Desktop 2.0.2
 
-[Download and verify the desktop release](https://github.com/cuongnguyengit/cc-auto-apt/releases/tag/desktop-v2.0.0) or install it on macOS 15+ for Intel or Apple Silicon with Homebrew.
+Agent and Warm-up now discard temporary sign-in changes. After updating, quit and reopen CC Auto and check **Accounts → Sign-in health**. Sign in again for any profile already missing renewal information.
+
+[Download and verify the desktop release](https://github.com/cuongnguyengit/cc-auto-apt/releases/tag/desktop-v2.0.2) or install it on macOS 15+ for Intel or Apple Silicon with Homebrew.
 
 ```sh
 brew install --cask cuongnguyengit/tap/cc-auto-desktop

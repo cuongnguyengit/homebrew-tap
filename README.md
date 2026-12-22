@@ -1,12 +1,12 @@
 # CC Auto Homebrew tap
 
-## CC Auto Desktop 2.0.5
+## CC Auto Desktop 2.0.6
 
-When VS Code reopens a conversation by UUID, CC Auto checks its original account and organization. New conversations still follow your routing policy.
+New and reopened VS Code chats keep the original account and organization after idle, quota changes and renewal. CC Auto selects a profile when launching a new chat. Wait for running tasks to finish before reloading VS Code.
 
 Run `cc-account session-routing inspect <UUID>` on the machine running Claude to check which local profile matches the conversation. Replace `<UUID>` with the Claude session ID. The output contains only the status and the profile name when matched.
 
-[Download and verify the desktop release](https://github.com/cuongnguyengit/cc-auto-apt/releases/tag/desktop-v2.0.5) or install it on macOS 15+ for Intel or Apple Silicon with Homebrew.
+[Download and verify the desktop release](https://github.com/cuongnguyengit/cc-auto-apt/releases/tag/desktop-v2.0.6) or install it on macOS 15+ for Intel or Apple Silicon with Homebrew.
 
 ```sh
 brew install --cask cuongnguyengit/tap/cc-auto-desktop

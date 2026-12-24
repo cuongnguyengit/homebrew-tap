@@ -1,12 +1,12 @@
 # CC Auto Homebrew tap
 
-## CC Auto Desktop 2.0.6
+## CC Auto Desktop 2.0.7
 
-New and reopened VS Code chats keep the original account and organization after idle, quota changes and renewal. CC Auto selects a profile when launching a new chat. Wait for running tasks to finish before reloading VS Code.
+CC Auto rechecks the current sign-in after your Mac wakes. The session list and timeline show background tasks, and VS Code conversations stay busy until the last pending turn finishes. Existing conversations retain their original account and organization. Wait for running tasks to finish before reloading VS Code.
 
-Run `cc-account session-routing inspect <UUID>` on the machine running Claude to check which local profile matches the conversation. Replace `<UUID>` with the Claude session ID. The output contains only the status and the profile name when matched.
+Run `cc-account session-routing inspect <UUID> --aliases` on the machine running Claude to see all matching local profiles in priority order. Replace `<UUID>` with the Claude session ID. The command excludes transcript text and credentials.
 
-[Download and verify the desktop release](https://github.com/cuongnguyengit/cc-auto-apt/releases/tag/desktop-v2.0.6) or install it on macOS 15+ for Intel or Apple Silicon with Homebrew.
+[Download and verify the desktop release](https://github.com/cuongnguyengit/cc-auto-apt/releases/tag/desktop-v2.0.7) or install it on macOS 15+ for Intel or Apple Silicon with Homebrew.
 
 ```sh
 brew install --cask cuongnguyengit/tap/cc-auto-desktop

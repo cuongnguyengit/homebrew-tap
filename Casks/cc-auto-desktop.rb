@@ -1,9 +1,9 @@
 cask "cc-auto-desktop" do
   arch arm: "arm64", intel: "amd64"
 
-  version "2.0.9"
-  sha256 arm: "7e430faa67d3203605ae7f49c4bb2757521e41f0612cbe706f313e3956fab28f",
-         intel: "088efdb79d2b7e40791ed663e5cf2d99608e7bb01554aecf537645523e0fc24f"
+  version "2.0.10"
+  sha256 arm: "0792a2db5fa37142eaed03f7a2e707c338b413d6cd44953af42c11e666e397e8",
+         intel: "95b86325e3fca0830b71292421e078348ef2837ef55969754b637b7440a63493"
 
   url "https://github.com/cuongnguyengit/cc-auto-apt/releases/download/desktop-v#{version}/cc-auto-desktop-#{version}-macos-#{arch}.tar.gz"
   name "CC Auto Desktop"
